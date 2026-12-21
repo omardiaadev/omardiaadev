@@ -1,13 +1,4 @@
-<p align="center">
-  <img src="assets/omardiaadev-banner.png" alt="omardiaadev" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://aunysillyme.dev"><img src="assets/nav-build.png" width="128" height="32" alt="WHAT I BUILD"></a>
-  <a href="https://x.com/AunySillyMe"><img src="assets/nav-chat.png" width="128" height="32" alt="SAY HI"></a>
-</p>
-
-# Hey, I'm Omar
+# I'm Omar
 
 I'm a backend developer. I'm currently studying Computer Engineering while taking on complex ideas to the next level by
 building scalable servers and custom solutions using Java and [many more](#technologies).
