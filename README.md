@@ -1,4 +1,13 @@
-# I'm Omar
+<p align="center">
+  <a href="#"><img src="assets/omardiaadev-banner.png" alt="omardiaadev" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/omardiaadev?tab=repositories&sort=stargazers"><img src="assets/omardiaadev-nav-build.png" width="128" height="32" alt="WHAT I BUILD"></a>
+  <a href="https://discord.gg/fWtQjEJgWX"><img src="assets/omardiaadev-nav-chat.png" width="128" height="32" alt="SAY HI"></a>
+</p>
+
+## Hey, I'm Omar
 
 I'm a backend developer. I'm currently studying Computer Engineering while taking on complex ideas to the next level by
 building scalable servers and custom solutions using Java and [many more](#technologies).
