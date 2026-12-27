@@ -76,9 +76,3 @@ I also build [open source](https://github.com/omardiaadev?tab=repositories&sort=
     <a href="#"><img alt="GitHub Stats" src="profile/cards/stats.svg"/></a>
     <a href="#"><img alt="GitHub Top Languages" src="profile/cards/top-langs.svg"/></a>
 </details>
-
-<div align="center">
-    <a href="#">
-        <img alt="Visitors" src="https://komarev.com/ghpvc/?username=omardiaadev&label=Visitors&color=0055F2&style=flat-square">
-    </a>
-</div>
