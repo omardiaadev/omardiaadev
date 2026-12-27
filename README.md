@@ -9,7 +9,7 @@
 
 ## Hey, I'm Omar
 
-I build custom software for individuals and business, but I'm also a hobbyist so I like testing new tooling to spark
+I build custom software for individuals and businesses, but I'm also a hobbyist who likes to test new tooling to spark
 some new ideas.
 
 I also open source my own [tools](https://github.com/omardiaadev?tab=repositories&sort=stargazers) in my free time.
